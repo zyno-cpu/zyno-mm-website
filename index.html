@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZYNO MM | Trusted Escrow Service</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="bg-glow-top" aria-hidden="true"></div>
+    <div class="bg-glow-bottom" aria-hidden="true"></div>
+
+    <div class="container">
+        
+        <header class="header animate-fade-in">
+            <div class="logo-container">
+                <img src="logo.png" alt="ZYNO MM Official Luxury Emblem" class="logo" width="120" height="120" loading="eager">
+            </div>
+            <h1 class="brand-title">ZYNO MM</h1>
+            <p class="brand-subtitle">Trusted Escrow Service</p>
+        </header>
+
+        <section class="hero-actions animate-fade-in-delayed" aria-label="Primary Call to Actions">
+            <a href="https://t.me/zynoo_mm" target="_blank" rel="noopener noreferrer" class="btn btn-primary" aria-label="Join our official Telegram Channel">
+                <i class="fa-brands fa-telegram" aria-hidden="true"></i> Join Telegram
+            </a>
+            <a href="#vouch-section" class="btn btn-secondary" aria-label="Navigate to submission form to leave a vouch">
+                <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i> Leave a Vouch
+            </a>
+        </section>
+
+        <main class="main-content">
+            
+            <section class="features-grid" aria-label="Core Service Benefits">
+                <article class="feature-card animate-scroll-reveal">
+                    <div class="icon-wrapper">
+                        <i class="fa-solid fa-crown" aria-hidden="true"></i>
+                    </div>
+                    <h3>Trusted</h3>
+                    <p>Backed by a flawless reputation and a track record of high-value deals handled with absolute integrity.</p>
+                </article>
+
+                <article class="feature-card animate-scroll-reveal">
+                    <div class="icon-wrapper">
+                        <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                    </div>
+                    <h3>Fast</h3>
+                    <p>Swift processing with zero unnecessary delays. Your transactions are completed in minutes, not hours.</p>
+                </article>
+
+                <article class="feature-card animate-scroll-reveal">
+                    <div class="icon-wrapper">
+                        <i class="fa-solid fa-lock" aria-hidden="true"></i>
+                    </div>
+                    <h3>Secure</h3>
+                    <p>Advanced security protocols safeguarding funds and assets until both parties fulfill their obligations completely.</p>
+                </article>
+            </section>
+
+            <section id="vouch-section" class="vouch-section animate-scroll-reveal" aria-labelledby="form-heading">
+                <div class="form-container">
+                    <div class="form-header">
+                        <h2 id="form-heading">Submit a Vouch</h2>
+                        <p>Share your successful deal experience with the community</p>
+                    </div>
+                    
+                    <form id="vouchForm" novalidate autocomplete="off">
+                        <div class="input-group">
+                            <label for="username">Telegram Username</label>
+                            <div class="input-wrapper">
+                                <span class="input-prefix" aria-hidden="true">@</span>
+                                <input 
+                                    type="text" 
+                                    id="username" 
+                                    name="username" 
+                                    placeholder="username" 
+                                    required
+                                    aria-required="true"
+                                >
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="review">Honest Review</label>
+                            <textarea 
+                                id="review" 
+                                name="review" 
+                                rows="4" 
+                                placeholder="Describe your experience with our middleman service..." 
+                                required
+                                aria-required="true"
+                            ></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-submit" id="submitBtn" aria-label="Submit client vouch feedback">
+                            <span class="btn-text">Submit Vouch</span>
+                            <span class="btn-loader hidden" aria-hidden="true"><i class="fa-solid fa-spinner fa-spin"></i></span>
+                        </button>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer" role="contentinfo">
+            <p class="copyright">&copy; 2026 ZYNO MM</p>
+            <div class="footer-links">
+                <span>Secure</span>
+                <span class="divider" aria-hidden="true">•</span>
+                <span>Trusted</span>
+                <span class="divider" aria-hidden="true">•</span>
+                <span>Professional</span>
+            </div>
+        </footer>
+    </div>
+
+    <div id="toast" class="toast hidden" role="alert" aria-live="assertive" aria-atomic="true"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
